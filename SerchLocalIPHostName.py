@@ -396,9 +396,9 @@ def resolve_hostname(
 
 
 def write_results(output_path: Path, results: list[tuple[ipaddress.IPv4Address, str]]) -> None:
-    """`IP : Hostname` 形式で結果をUTF-8ファイルに書き出す。"""
+    """`:` の位置が揃うようIPv4アドレスを15文字幅でパディングしてUTF-8ファイルに書き出す。"""
     output_path.parent.mkdir(parents=True, exist_ok=True)
-    lines = [f"{ip} : {hostname}\n" for ip, hostname in results]
+    lines = [f"{str(ip):<15} : {hostname}\n" for ip, hostname in results]
     output_path.write_text("".join(lines), encoding="utf-8")
 
 

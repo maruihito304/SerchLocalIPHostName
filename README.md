@@ -17,8 +17,10 @@ python SerchLocalIPHostName.py output.txt
 
 ## 出力フォーマット
 
+IPv4アドレスを最大幅（15文字）で左寄せスペースパディングし、`:` の位置を揃えて出力します。
+
 ```text
-xxx.xxx.xxx.xxx : Hostname1
-xxx.xxx.xxx.xxx : Hostname2
-xxx.xxx.xxx.xxx : Hostname3
+192.168.1.1     : Hostname1
+192.168.1.10    : Hostname2
+192.168.100.100 : Hostname3
 ```
