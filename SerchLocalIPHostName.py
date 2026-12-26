@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """
 LAN内のアクティブなマシンのIPアドレスとホスト名を取得してファイルに出力するスクリプト。
-本スクリプトは Gemini4 Neon を使用して作成しました。
 """
 
 from __future__ import annotations
